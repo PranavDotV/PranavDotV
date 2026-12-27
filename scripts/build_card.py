@@ -13,7 +13,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-USER = os.environ.get("GH_USER") or "Pranav-embedded"
+USER = os.environ.get("GH_USER") or "PranavDotV"
 TOKEN = os.environ.get("GH_TOKEN") or ""
 
 # ───────────────────────────── PROFILE (edit me) ─────────────────────────────

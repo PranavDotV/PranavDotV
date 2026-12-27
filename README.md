@@ -3,16 +3,16 @@
 
 <img src="assets/banner.png" alt="Pranav Duse — VLSI Engineer: RTL Design, Verification, FPGA, Embedded" width="100%" />
 
-<a href="https://github.com/Pranav-embedded">
+<a href="https://github.com/PranavDotV">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=7FD3FF&center=true&vCenter=true&width=760&height=45&lines=Writing+synthesizable+RTL;Designing+FIFO+and+FSM+based+RTL;Verilog+%7C+SystemVerilog+%7C+VHDL;Open+to+VLSI+internship+opportunities" alt="Typing intro" />
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/pranav-duse-20034227a"><img src="https://img.shields.io/badge/LinkedIn-0a1620?style=for-the-badge&logo=linkedin&logoColor=7fd3ff" /></a>
+<a href="https://www.linkedin.com/in/pranav-duse-20034227a"><img src="https://img.shields.io/badge/LinkedIn-0a1620?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzdmZDNmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" /></a>
 <a href="mailto:dusepranav@gmail.com"><img src="https://img.shields.io/badge/Email-0a1620?style=for-the-badge&logo=gmail&logoColor=7fd3ff" /></a>
 <a href="https://instagram.com/pranav_duse"><img src="https://img.shields.io/badge/Instagram-0a1620?style=for-the-badge&logo=instagram&logoColor=7fd3ff" /></a>
-<img src="https://komarev.com/ghpvc/?username=Pranav-embedded&style=for-the-badge&color=0d3b55&labelColor=0a1620&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=PranavDotV&style=for-the-badge&color=0d3b55&labelColor=0a1620&label=PROFILE+VIEWS" />
 
 <br/><br/>
 
@@ -27,12 +27,12 @@
 <div align="center">
 <table>
   <tr>
-    <td><a href="https://github.com/Pranav-embedded/FIFO"><img src="assets/project-1.svg" width="440" alt="Synchronous FIFO" /></a></td>
-    <td><a href="https://github.com/Pranav-embedded/vending-machine"><img src="assets/project-2.svg" width="440" alt="Vending Machine Controller" /></a></td>
+    <td><a href="https://github.com/PranavDotV/FIFO"><img src="assets/project-1.svg" width="440" alt="Synchronous FIFO" /></a></td>
+    <td><a href="https://github.com/PranavDotV/vending-machine"><img src="assets/project-2.svg" width="440" alt="Vending Machine Controller" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Pranav-embedded?tab=repositories"><img src="assets/project-3.svg" width="440" alt="Spider-Inspired Quadruped Robot" /></a></td>
-    <td><a href="https://github.com/Pranav-embedded?tab=repositories"><img src="assets/project-4.svg" width="440" alt="Freelance PCB Design" /></a></td>
+    <td><a href="https://github.com/PranavDotV?tab=repositories"><img src="assets/project-3.svg" width="440" alt="Spider-Inspired Quadruped Robot" /></a></td>
+    <td><a href="https://github.com/PranavDotV?tab=repositories"><img src="assets/project-4.svg" width="440" alt="Freelance PCB Design" /></a></td>
   </tr>
 </table>
 </div>
@@ -110,7 +110,7 @@
 <div align="center">
   <img src="assets/highlights.svg" alt="CircuitVista 2K26 3rd place, IEEE Innovate and Investigate top 10, L&T EduTech VHDL course" width="100%" />
   <br/><br/>
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pranav-embedded&bg_color=0a1620&color=7fd3ff&line=1aa7ec&point=ffffff&area=true&area_color=1aa7ec&hide_border=true&custom_title=Contribution%20Activity" />
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=PranavDotV&bg_color=0a1620&color=7fd3ff&line=1aa7ec&point=ffffff&area=true&area_color=1aa7ec&hide_border=true&custom_title=Contribution%20Activity" />
 </div>
 
 <br/>

@@ -3,7 +3,7 @@
 You can delete this file from the repo after setup. GitHub only shows `README.md` on your profile.
 
 ## 1. Upload everything
-- The repo must be public and named exactly like your username: `Pranav-embedded/Pranav-embedded`
+- The repo must be public and named exactly like your username: `PranavDotV/PranavDotV`
 - Keep the folder layout: `README.md`, `assets/`, `scripts/`, `.github/workflows/`
 
 ## 2. Allow the workflows to save images
@@ -29,4 +29,4 @@ You can delete this file from the repo after setup. GitHub only shows `README.md
   - `python scripts/make_banner.py photo.png`
   - `python scripts/build_card.py`
 - If the face looks cut off in the ASCII art, change `CROP` at the top of `scripts/make_ascii.py`
-- If you rename your GitHub account: rename the profile repo too, then find-and-replace `Pranav-embedded` in `README.md` and `scripts/build_card.py`
+- If you rename your GitHub account: rename the profile repo too, then find-and-replace `PranavDotV` in `README.md` and `scripts/build_card.py`
